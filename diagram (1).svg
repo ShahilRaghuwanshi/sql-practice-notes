@@ -1,0 +1,104 @@
+<svg class="dark " xmlns="http://www.w3.org/2000/svg" viewBox="0 0 810 204" width="810" height="204" id="m0d306d__root" data-diagram-type="ascii">
+  <style data-mercat-style="universal">.mercat text{font-family:'Google Sans',Roboto,Arial,sans-serif;fill:var(--m-text);dominant-baseline:central}.mercat .m-node .m-shape{fill:var(--m-node-fill);stroke:var(--m-node-stroke);stroke-width:1.5px}.mercat .m-edge .m-path{fill:none;stroke:var(--m-line);stroke-width:1.5px}.mercat .m-note .m-shape{fill:var(--m-note-fill);stroke:var(--m-note-stroke);stroke-width:1px}.mercat .m-note .m-label{fill:var(--m-note-text)}.mercat .t-label{font-size:13px;font-weight:500}</style>
+  <style data-mercat-style="theme-light">#m0d306d__root{--m-bg:#ffffff;--m-text:#1f1f1f;--m-line:#545454;--m-node-fill:#f8f9fa;--m-node-stroke:#747775;--m-note-fill:#fef9e7;--m-note-stroke:#f39c12;--m-note-text:#1f1f1f}</style>
+  <style data-mercat-style="theme-dark">#m0d306d__root.dark{--m-bg:#1f1f1f;--m-text:#e3e3e3;--m-line:#bfbfbf;--m-node-fill:#2d2e30;--m-node-stroke:#8e918f;--m-note-fill:#69550d;--m-note-stroke:#f39c12;--m-note-text:#e3e3e3}</style>
+  <style data-mercat-style="type">#m0d306d__root .stadium-pill{fill:var(--m-bg);stroke:var(--m-node-stroke);stroke-width:1.5px}#m0d306d__root .label-text{fill:var(--m-text);font-size:13px;font-weight:500;white-space:pre}#m0d306d__root .arrow-line,#m0d306d__root .bus-line{fill:none;stroke:var(--m-line);stroke-width:1.5px;stroke-linecap:round;stroke-linejoin:round}#m0d306d__root .annotation-text{fill:var(--m-text);font-size:12px;font-weight:500;white-space:pre}</style>
+  <style data-mercat-style="diagram">#m0d306d__root text{font-family:Google Sans Mono, Roboto Mono, monospace}</style>
+  <g class="mercat mercat-ascii">
+    <defs>
+      <marker id="m0d306d__mk-arrow" refX="9.45" refY="3.4" markerWidth="10.8" markerHeight="6.8" markerUnits="userSpaceOnUse" orient="auto-start-reverse">
+        <path d="M 0 0 L 10.8 3.4 L 0 6.8 Z" class="m-marker" fill="var(--m-line)" stroke="none"/>
+      </marker>
+    </defs>
+    <g class="m-node shape inner" id="m0d306d__node__n0" data-role="step">
+      <rect x="369.5" y="59" width="192" height="20" rx="10" ry="10" class="m-shape stadium-pill"/>
+      <text x="465.5" y="69" class="m-label t-label label-text" text-anchor="middle">Aapki abhi wali file</text>
+    </g>
+    <g class="m-node shape inner" id="m0d306d__node__n1" data-role="step">
+      <rect x="374" y="81" width="421" height="20" rx="10" ry="10" class="m-shape stadium-pill"/>
+      <text x="584.5" y="91" class="m-label t-label label-text" text-anchor="middle">Primary Key, Foreign Key, Unique, Check, Default</text>
+    </g>
+    <g class="m-node shape inner" id="m0d306d__node__n2" data-role="step">
+      <rect x="374" y="103" width="353" height="20" rx="10" ry="10" class="m-shape stadium-pill"/>
+      <text x="550.5" y="113" class="m-label t-label label-text" text-anchor="middle">WHERE, GROUP BY, HAVING, ORDER BY, LIMIT</text>
+    </g>
+    <g class="m-node shape inner" id="m0d306d__node__n3" data-role="step">
+      <rect x="374" y="125" width="319" height="20" rx="10" ry="10" class="m-shape stadium-pill"/>
+      <text x="533.5" y="135" class="m-label t-label label-text" text-anchor="middle">INNER, LEFT, RIGHT, FULL JOIN, UNION</text>
+    </g>
+    <g class="m-node shape inner" id="m0d306d__node__n4" data-role="step">
+      <rect x="369.85" y="147" width="199.8" height="20" rx="10" ry="10" class="m-shape stadium-pill"/>
+      <text x="469.75" y="157" class="m-label t-label label-text" text-anchor="middle">Nested queries, Views</text>
+    </g>
+    <g class="m-node shape inner" id="m0d306d__node__n5" data-role="step">
+      <rect x="372.3" y="169" width="254.4" height="20" rx="10" ry="10" class="m-shape stadium-pill"/>
+      <text x="499.5" y="179" class="m-label t-label label-text" text-anchor="middle">RANK, DENSE_RANK, ROW_NUMBER</text>
+    </g>
+    <g class="m-edge" id="m0d306d__edge__pt__a1__0" data-role="connector">
+      <line x1="19.25" y1="47" x2="36.25" y2="47" class="m-path bus-line"/>
+    </g>
+    <g class="m-edge" id="m0d306d__edge__pt__a2__0" data-role="connector">
+      <line x1="19.25" y1="69" x2="36.25" y2="69" class="m-path bus-line"/>
+    </g>
+    <g class="m-edge" id="m0d306d__edge__n0__pt__0" data-role="connector">
+      <line x1="369.5" y1="69" x2="339.35" y2="69" class="m-path arrow-line" marker-end="url(#m0d306d__mk-arrow)"/>
+    </g>
+    <g class="m-edge" id="m0d306d__edge__pt__a3__0" data-role="connector">
+      <line x1="19.25" y1="91" x2="36.25" y2="91" class="m-path bus-line"/>
+    </g>
+    <g class="m-edge" id="m0d306d__edge__n1__pt__0" data-role="connector">
+      <line x1="374" y1="91" x2="339.35" y2="91" class="m-path arrow-line" marker-end="url(#m0d306d__mk-arrow)"/>
+    </g>
+    <g class="m-edge" id="m0d306d__edge__pt__a4__0" data-role="connector">
+      <line x1="19.25" y1="113" x2="36.25" y2="113" class="m-path bus-line"/>
+    </g>
+    <g class="m-edge" id="m0d306d__edge__n2__pt__0" data-role="connector">
+      <line x1="374" y1="113" x2="339.35" y2="113" class="m-path arrow-line" marker-end="url(#m0d306d__mk-arrow)"/>
+    </g>
+    <g class="m-edge" id="m0d306d__edge__pt__a5__0" data-role="connector">
+      <line x1="19.25" y1="135" x2="36.25" y2="135" class="m-path bus-line"/>
+    </g>
+    <g class="m-edge" id="m0d306d__edge__n3__pt__0" data-role="connector">
+      <line x1="374" y1="135" x2="339.35" y2="135" class="m-path arrow-line" marker-end="url(#m0d306d__mk-arrow)"/>
+    </g>
+    <g class="m-edge" id="m0d306d__edge__pt__a6__0" data-role="connector">
+      <line x1="19.25" y1="157" x2="36.25" y2="157" class="m-path bus-line"/>
+    </g>
+    <g class="m-edge" id="m0d306d__edge__n4__pt__0" data-role="connector">
+      <line x1="369.85" y1="157" x2="339.35" y2="157" class="m-path arrow-line" marker-end="url(#m0d306d__mk-arrow)"/>
+    </g>
+    <g class="m-edge" id="m0d306d__edge__pt__a7__0" data-role="connector">
+      <line x1="19.25" y1="179" x2="36.25" y2="179" class="m-path bus-line"/>
+    </g>
+    <g class="m-edge" id="m0d306d__edge__n5__pt__0" data-role="connector">
+      <line x1="372.3" y1="179" x2="339.35" y2="179" class="m-path arrow-line" marker-end="url(#m0d306d__mk-arrow)"/>
+    </g>
+    <g class="m-edge" id="m0d306d__edge__pt__pt__0" data-role="connector">
+      <line x1="19.25" y1="47" x2="19.25" y2="179" class="m-path bus-line"/>
+    </g>
+    <g class="m-node m-note" id="m0d306d__note__a0" data-role="annotation">
+      <text x="15" y="25" class="m-label t-label annotation-text" text-anchor="start">sql-learning-journey/</text>
+    </g>
+    <g class="m-node m-note" id="m0d306d__note__a1" data-role="annotation">
+      <text x="49" y="47" class="m-label t-label annotation-text" text-anchor="start">README.md</text>
+    </g>
+    <g class="m-node m-note" id="m0d306d__note__a2" data-role="annotation">
+      <text x="49" y="69" class="m-label t-label annotation-text" text-anchor="start">01_sql_commands_overview.sql</text>
+    </g>
+    <g class="m-node m-note" id="m0d306d__note__a3" data-role="annotation">
+      <text x="49" y="91" class="m-label t-label annotation-text" text-anchor="start">02_constraints_and_keys.sql</text>
+    </g>
+    <g class="m-node m-note" id="m0d306d__note__a4" data-role="annotation">
+      <text x="49" y="113" class="m-label t-label annotation-text" text-anchor="start">03_clauses_and_operators.sql</text>
+    </g>
+    <g class="m-node m-note" id="m0d306d__note__a5" data-role="annotation">
+      <text x="49" y="135" class="m-label t-label annotation-text" text-anchor="start">04_joins_and_unions.sql</text>
+    </g>
+    <g class="m-node m-note" id="m0d306d__note__a6" data-role="annotation">
+      <text x="49" y="157" class="m-label t-label annotation-text" text-anchor="start">05_subqueries_and_views.sql</text>
+    </g>
+    <g class="m-node m-note" id="m0d306d__note__a7" data-role="annotation">
+      <text x="49" y="179" class="m-label t-label annotation-text" text-anchor="start">06_window_functions.sql</text>
+    </g>
+  </g>
+</svg>
