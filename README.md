@@ -1,16 +1,27 @@
-# SQL Commands Cheat Sheet 🗄️
+# SQL Learning Journey & Notes 🗄️
 
-A structured, practical SQL reference script covering the **5 core categories of SQL commands** with executable examples (MySQL syntax).
+Welcome to my SQL repository! This repo documents my step-by-step learning and hands-on practice with SQL concepts, queries, and database management (using MySQL syntax).
 
-## 📚 Topics Covered
+## 📂 Repository Structure
 
-1. **DDL (Data Definition Language)** – `CREATE`, `ALTER`, `TRUNCATE`, `DROP`
-2. **DML (Data Manipulation Language)** – `INSERT`, `UPDATE`, `DELETE`
-3. **DCL (Data Control Language)** – `GRANT`, `REVOKE`
-4. **TCL (Transaction Control Language)** – `START TRANSACTION`, `SAVEPOINT`, `ROLLBACK`, `COMMIT`
-5. **DQL (Data Query Language)** – `SELECT`
+| # | File Name | Topics Covered | Status |
+| :--- | :--- | :--- | :--- |
+| 01 | [`01_sql_commands_overview.sql`](./01_sql_commands_overview.sql) | DDL, DML, DCL, TCL, and DQL Commands | ✅ Completed |
+| 02 | `02_constraints_and_keys.sql` | Primary Key, Foreign Key, Unique, Check, Default | 🚧 Upcoming |
+| 03 | `03_clauses_and_operators.sql` | `WHERE`, `GROUP BY`, `HAVING`, `ORDER BY`, `LIMIT` | 🚧 Upcoming |
+| 04 | `04_joins_and_unions.sql` | `INNER`, `LEFT`, `RIGHT`, `FULL JOIN`, `UNION` | 🚧 Upcoming |
+| 05 | `05_subqueries_and_views.sql` | Nested Queries, CTEs, Views | 🚧 Upcoming |
+| 06 | `06_window_functions.sql` | `RANK`, `DENSE_RANK`, `ROW_NUMBER`, `OVER()` | 🚧 Upcoming |
 
-## 🚀 How to Use
-1. Clone or download `sql_commands.sql`.
-2. Open the script in **MySQL Workbench**, **DBeaver**, or your preferred SQL client.
-3. Run the queries step-by-step to see how database schemas, records, permissions, and transactions behave.
+---
+
+## 🚀 How to Use These Scripts
+1. **Clone or Download** this repository to your local machine.
+2. Open any `.sql` file in **MySQL Workbench**, **DBeaver**, or **VS Code**.
+3. Run the queries step-by-step to see practical examples in action.
+
+---
+
+## 🛠️ Tools & Tech
+* **Database:** MySQL
+* **Editor:** MySQL Workbench / VS Code
