@@ -1,8 +1,0 @@
-sql-learning-journey/
-├── README.md
-├── 01_sql_commands_overview.sql      <-- (Aapki abhi wali file)
-├── 02_constraints_and_keys.sql       <-- (Primary Key, Foreign Key, Unique, Check, Default)
-├── 03_clauses_and_operators.sql      <-- (WHERE, GROUP BY, HAVING, ORDER BY, LIMIT)
-├── 04_joins_and_unions.sql           <-- (INNER, LEFT, RIGHT, FULL JOIN, UNION)
-├── 05_subqueries_and_views.sql       <-- (Nested queries, Views)
-└── 06_window_functions.sql           <-- (RANK, DENSE_RANK, ROW_NUMBER)
