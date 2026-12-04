@@ -8,7 +8,7 @@ Welcome to my SQL repository! This repo documents my step-by-step learning and h
 | :--- | :--- | :--- | :--- |
 | 01 | [`01_sql_commands_overview.sql`](./01_sql_commands_overview.sql) | DDL, DML, DCL, TCL, and DQL Commands | ✅ Completed |
 | 02 | [`02_constraints_and_keys.sql`](./02_constraints_and_keys.sql) | Primary Key, Foreign Key, Unique, Check, Default, Not Null | ✅ Completed |
-| 03 | `03_clauses_and_operators.sql` | `WHERE`, `GROUP BY`, `HAVING`, `ORDER BY`, `LIMIT` | 🚧 Upcoming |
+| 03 | [`03_sql_functions.sql`](./03_sql_functions.sql) | Aggregate (`AVG`, `COUNT`, `MAX`, `MIN`, `SUM`) & Scalar Functions | ✅ Completed |
 | 04 | `04_joins_and_unions.sql` | `INNER`, `LEFT`, `RIGHT`, `FULL JOIN`, `UNION` | 🚧 Upcoming |
 | 05 | `05_subqueries_and_views.sql` | Nested Queries, CTEs, Views | 🚧 Upcoming |
 | 06 | `06_window_functions.sql` | `RANK`, `DENSE_RANK`, `ROW_NUMBER`, `OVER()` | 🚧 Upcoming |
