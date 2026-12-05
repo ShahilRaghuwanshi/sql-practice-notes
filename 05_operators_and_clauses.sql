@@ -7,7 +7,7 @@ Part 1: SQL Operators
   2. Comparison Operators (=, >, <, >=, <=, <>)
   3. Logical Operators    (AND, OR, BETWEEN, IN, NOT, LIKE)
 
-Part 2: SQL Query Structure & Clauses (Execution & Writing Order)
+Part 2: SQL Query Structure & Clauses
   SELECT column_name(s)
   FROM table_name
   WHERE condition
@@ -39,54 +39,93 @@ INSERT INTO customer VALUES
 SELECT * FROM customer;
 
 -- -----------------------------------------------------------------
--- 1. Arithmetic Operators (+, -, *, /, %)
--- Question: Calculate the total bill amount for each customer.
+-- 1. ARITHMETIC OPERATORS
+-- -----------------------------------------------------------------
+/*
++----------+-----------------------------------+
+
+| Operator | Description                       |
++----------+-----------------------------------+
+
+| +        | Addition                          |
+| -        | Subtraction                       |
+| *        | Multiplication                    |
+| /        | Division                          |
+| %        | Modulo (Remainder)                |
++----------+-----------------------------------+
+*/
+
+-- Question: Calculate the bill amount for each customer.
 SELECT 
     customer_id, 
     product_rate, 
     quantity, 
-    (product_rate * quantity) AS bill_amount 
+    (product_rate * quantity) AS bill 
 FROM customer;
 
 -- -----------------------------------------------------------------
--- 2. Comparison Operators (=, >, <, >=, <=, <>)
+-- 2. COMPARISON OPERATORS
+-- -----------------------------------------------------------------
+/*
++----------+-----------------------------------+
+
+| Operator | Description                       |
++----------+-----------------------------------+
+
+| =        | Equal to                          |
+| >        | Greater than                      |
+| <        | Less than                         |
+| >=       | Greater than or equal to          |
+| <=       | Less than or equal to             |
+| <>       | Not equal to                      |
++----------+-----------------------------------+
+*/
+
 -- Question: Find customers who bought 4 or more items.
 SELECT * 
 FROM customer
 WHERE quantity >= 4;
 
 -- -----------------------------------------------------------------
--- 3. Logical Operators (AND, OR, BETWEEN, IN, NOT, LIKE)
+-- 3. LOGICAL OPERATORS
+-- -----------------------------------------------------------------
+/*
+- AND     : True if both conditions are true
+- OR      : True if at least one condition is true
+- BETWEEN : Checks if a value is within an inclusive range
+- IN      : Checks if a value matches any value in a list
+- NOT     : Negates a condition
+- LIKE    : Searches for a specified pattern in a column
+*/
 
--- AND: Both conditions must be true
+-- Question: Find customers with an even customer_id AND quantity >= 4.
 SELECT * 
 FROM customer
 WHERE customer_id % 2 = 0 AND quantity >= 4;
 
--- OR: At least one condition must be true
-SELECT * 
-FROM customer
-WHERE product_rate >= 200 OR quantity >= 5;
-
--- BETWEEN: Within an inclusive range
-SELECT * 
-FROM customer
-WHERE product_rate BETWEEN 50 AND 150;
-
--- IN / NOT IN: Match values in a list
+-- OR, BETWEEN, IN, NOT examples:
+SELECT * FROM customer WHERE product_rate >= 200 OR quantity >= 5;
+SELECT * FROM customer WHERE product_rate BETWEEN 50 AND 150;
 SELECT * FROM customer WHERE customer_id IN (1, 3);
 SELECT * FROM customer WHERE customer_id NOT IN (2);
 
--- LIKE: Pattern matching ('%' = multiple chars, '_' = single char)
-SELECT * FROM student WHERE name LIKE '%a%'; -- Contains 'a' anywhere
-SELECT * FROM student WHERE name LIKE 'a%';  -- Starts with 'a'
-SELECT * FROM student WHERE name LIKE '_a%'; -- 'a' as the second letter
+-- LIKE Operator (Pattern Matching)
+SELECT * FROM student;
+
+-- Students whose name contains the letter 'a'
+SELECT * FROM student WHERE name LIKE '%a%'; 
+
+-- Students whose name starts with the letter 'a'
+SELECT * FROM student WHERE name LIKE 'a%'; 
+
+-- Students whose name has 'a' as the second letter
+SELECT * FROM student WHERE name LIKE '_a%'; 
 
 -- =================================================================
 -- PART 2: SQL QUERY STRUCTURE & CLAUSES
 -- =================================================================
 
--- Drop child table first to avoid Foreign Key constraint error
+-- Drop child table first to avoid Foreign Key constraint errors
 DROP TABLE IF EXISTS EMI_EMPLOYEE;
 DROP TABLE IF EXISTS EMI_DEPARTMENT;
 
@@ -132,34 +171,42 @@ VALUES ('e7', 'Saurabh', 67000, 'd4', '1978-03-04');
 SELECT * FROM EMI_EMPLOYEE;
 
 -- -----------------------------------------------------------------
--- CLAUSE EXAMPLES:
+-- 1. GROUP BY CLAUSE
+-- Question: Find the number of employees in each department.
 -- -----------------------------------------------------------------
-
--- 1. GROUP BY + LEFT JOIN
--- Question: Find the number of employees in each department (including 0-employee departments).
 SELECT 
     d.DEPARTMENT, 
-    COUNT(e.EMP_ID) AS employee_count 
+    COUNT(e.EMP_ID) AS NO_OF_EMPLOYEE 
 FROM EMI_DEPARTMENT d 
 LEFT JOIN EMI_EMPLOYEE e 
     ON d.DEPT_ID = e.DEPT_ID
 GROUP BY d.DEPARTMENT;
 
--- 2. HAVING Clause (Filters grouped aggregate results)
--- Question: Find departments that have more than 1 employee.
+-- -----------------------------------------------------------------
+-- 2. HAVING CLAUSE
+-- Question: Filter departments having 2 or more employees.
+-- Note: Standard SQL executes HAVING before SELECT, so column aliases 
+-- like 'NO_OF_EMPLOYEE' should not be relied upon in HAVING; use COUNT(e.EMP_ID).
+-- -----------------------------------------------------------------
 SELECT 
     d.DEPARTMENT, 
-    COUNT(e.EMP_ID) AS employee_count 
+    COUNT(e.EMP_ID) AS NO_OF_EMPLOYEE
 FROM EMI_DEPARTMENT d 
 LEFT JOIN EMI_EMPLOYEE e 
     ON d.DEPT_ID = e.DEPT_ID
 GROUP BY d.DEPARTMENT
-HAVING COUNT(e.EMP_ID) > 1;
+HAVING COUNT(e.EMP_ID) >= 2;
 
--- 3. WHERE + ORDER BY + LIMIT
--- Question: Find top 3 highest-paid employees earning more than 20,000.
-SELECT EMP_ID, NAME, SALARY 
-FROM EMI_EMPLOYEE
-WHERE SALARY > 20000
-ORDER BY SALARY DESC
-LIMIT 3;
+-- -----------------------------------------------------------------
+-- 3. ORDER BY CLAUSE
+-- Question: Sort departments by employee count in descending order.
+-- Note: ORDER BY executes after SELECT, so aliases like 'NO_OF_EMPLOYEE' work here.
+-- -----------------------------------------------------------------
+SELECT 
+    d.DEPARTMENT, 
+    COUNT(e.EMP_ID) AS NO_OF_EMPLOYEE
+FROM EMI_DEPARTMENT d 
+LEFT JOIN EMI_EMPLOYEE e 
+    ON d.DEPT_ID = e.DEPT_ID
+GROUP BY d.DEPARTMENT
+ORDER BY NO_OF_EMPLOYEE DESC;
