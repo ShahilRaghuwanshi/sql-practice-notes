@@ -10,9 +10,10 @@ Welcome to my SQL repository! This repo documents my step-by-step learning and h
 | 02 | [`02_constraints_and_keys.sql`](./02_constraints_and_keys.sql) | Primary Key, Foreign Key, Unique, Check, Default, Not Null | ✅ Completed |
 | 03 | [`03_sql_functions.sql`](./03_sql_functions.sql) | Aggregate (`AVG`, `COUNT`, `MAX`, `MIN`, `SUM`) & Scalar Functions | ✅ Completed |
 | 04 | [`04_joins_and_unions.sql`](./04_joins_and_unions.sql) | `INNER`, `LEFT`, `RIGHT`, `FULL`, `SELF`, `CROSS JOIN`, `UNION`, `UNION ALL` | ✅ Completed |
-| 05 | [`05_operators_and_clauses.sql`](./05_operators_and_clauses.sql) | Arithmetic, Comparison, Logical Operators & Clauses (`GROUP BY`, `HAVING`, `ORDER BY`) | ✅ Completed |
-| 06 | `06_subqueries_and_views.sql` | Nested Queries, CTEs, Views | 🚧 Upcoming |
-| 07 | `07_window_functions.sql` | `RANK`, `DENSE_RANK`, `ROW_NUMBER`, `OVER()` | 🚧 Upcoming |
+| 05 | [`05_clauses_and_operators.sql`](./05_clauses_and_operators.sql) | Arithmetic, Comparison, Logical Operators & Clauses (`WHERE`, `GROUP BY`, `HAVING`, `ORDER BY`) | ✅ Completed |
+| 06 | [`06_views_indexing_case.sql`](./06_views_indexing_case.sql) | Views (CRUD), Indexing, and `CASE` Statements | ✅ Completed |
+| 07 | `07_subqueries_and_ctes.sql` | Nested Subqueries, Correlated Subqueries, CTEs (`WITH`) | 🚧 Upcoming |
+| 08 | `08_window_functions.sql` | `RANK`, `DENSE_RANK`, `ROW_NUMBER`, `OVER()` | 🚧 Upcoming |
 
 ---
 
